@@ -30,7 +30,6 @@ public class UserController {
    @PatchMapping("/{id}")
    public UserResponse update(@PathVariable String id,
                               @RequestBody UserUpdateRequest userUpdateRequest) {
-      ResponseEntity
       return userService.update(id, userUpdateRequest);
    }
 
