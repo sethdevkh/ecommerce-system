@@ -1,6 +1,7 @@
 package co.istad.chanchhaya.ecommerce.payment.domain;
 
-
+import co.istad.chanchhaya.ecommerce.domain.valueobject.Money;
+import co.istad.chanchhaya.ecommerce.domain.valueobject.PaymentStatus;
 import co.istad.chanchhaya.ecommerce.payment.domain.entity.CreditEntry;
 import co.istad.chanchhaya.ecommerce.payment.domain.entity.CreditHistory;
 import co.istad.chanchhaya.ecommerce.payment.domain.entity.Payment;
@@ -10,8 +11,6 @@ import co.istad.chanchhaya.ecommerce.payment.domain.event.PaymentEvent;
 import co.istad.chanchhaya.ecommerce.payment.domain.event.PaymentFailedEvent;
 import co.istad.chanchhaya.ecommerce.payment.domain.valueobject.CreditHistoryId;
 import co.istad.chanchhaya.ecommerce.payment.domain.valueobject.TransactionType;
-import com.sethdevkh.ecommerce.system.domain.valueobject.Money;
-import com.sethdevkh.ecommerce.system.domain.valueobject.PaymentStatus;
 
 import java.time.ZoneId;
 import java.time.ZonedDateTime;
@@ -31,6 +30,9 @@ public class PaymentDomainServiceImpl implements PaymentDomainService {
         subtractCreditEntry(payment, creditEntry);
         updateCreditHistory(payment, creditHistories, TransactionType.DEBIT);
         validateCreditHistory(creditEntry, creditHistories, failureMessages);
+
+        IO.println("Failure messages is empty: " + failureMessages.isEmpty());
+        IO.println("Failure messages is empty: " + failureMessages);
 
         if (failureMessages.isEmpty()) {
             payment.updateStatus(PaymentStatus.COMPLETED);
@@ -87,6 +89,9 @@ public class PaymentDomainServiceImpl implements PaymentDomainService {
                                        List<String> failureMessages) {
             Money totalCreditHistory = getTotalHistoryAmount(creditHistories, TransactionType.CREDIT);
             Money totalDebitHistory = getTotalHistoryAmount(creditHistories, TransactionType.DEBIT);
+
+            IO.println("totalCreditHist: " + totalCreditHistory.getAmount());
+            IO.println("totalDebitHist: " + totalDebitHistory.getAmount());
 
             if (totalDebitHistory.isGreaterThan(totalCreditHistory)) {
                 failureMessages.add("Customer with id=" + creditEntry.getCustomerId().value() +

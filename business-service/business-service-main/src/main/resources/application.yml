@@ -1,30 +1,33 @@
 server:
   port: 8552
-  forward-headers-strategy: framework
+
 spring:
   application:
     name: business-service
   profiles:
     active: dev
-#  config:
-#    import:
-#      - nacos:business-service.yml
+  config:
+    import:
+      - nacos:${spring.application.name}.${spring.cloud.nacos.config.file-extension}
   cloud:
-#    nacos:
-#      config:
-#        file-extension: yml
-#        namespace: ${spring.profiles.active}
-#      discovery:
-#        server-addr: localhost:8848
-#        username: nacos
-#        password: 6090
-#        namespace: ${spring.profiles.active}
     nacos:
       config:
         file-extension: yaml
         namespace: ${spring.profiles.active}
       discovery:
-        server-addr: localhost:8848
-        username: nacos
-        password: 6090
         namespace: ${spring.profiles.active}
+      username: nacos
+      password: qwer
+      server-addr: 127.0.0.1:8848
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    username: ecommerce_usr
+    password: qwerqwer
+    url: jdbc:postgresql://localhost:8432/db_business
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true

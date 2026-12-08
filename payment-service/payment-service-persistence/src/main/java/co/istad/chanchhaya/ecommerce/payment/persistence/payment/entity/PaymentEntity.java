@@ -1,6 +1,6 @@
 package co.istad.chanchhaya.ecommerce.payment.persistence.payment.entity;
 
-import com.sethdevkh.ecommerce.system.domain.valueobject.PaymentStatus;
+import co.istad.chanchhaya.ecommerce.domain.valueobject.PaymentStatus;
 import lombok.*;
 
 import jakarta.persistence.*;

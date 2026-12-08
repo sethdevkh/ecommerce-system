@@ -1,8 +1,7 @@
 package co.istad.chanchhaya.ecommerce.payment.domain.event;
 
-
+import co.istad.chanchhaya.ecommerce.domain.event.DomainEvent;
 import co.istad.chanchhaya.ecommerce.payment.domain.entity.Payment;
-import com.sethdevkh.ecommerce.system.domain.event.DomainEvent;
 
 import java.time.ZonedDateTime;
 import java.util.List;

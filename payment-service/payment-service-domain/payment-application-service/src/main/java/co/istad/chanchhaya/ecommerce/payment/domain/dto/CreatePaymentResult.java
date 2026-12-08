@@ -1,8 +1,6 @@
 package co.istad.chanchhaya.ecommerce.payment.domain.dto;
 
-
-
-import com.sethdevkh.ecommerce.system.domain.valueobject.PaymentStatus;
+import co.istad.chanchhaya.ecommerce.domain.valueobject.PaymentStatus;
 
 import java.util.UUID;
 

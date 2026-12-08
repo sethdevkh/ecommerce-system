@@ -1,12 +1,11 @@
 package co.istad.chanchhaya.ecommerce.payment.domain.entity;
 
-
+import co.istad.chanchhaya.ecommerce.domain.entity.AggregateRoot;
+import co.istad.chanchhaya.ecommerce.domain.valueobject.CustomerId;
+import co.istad.chanchhaya.ecommerce.domain.valueobject.Money;
+import co.istad.chanchhaya.ecommerce.domain.valueobject.OrderId;
+import co.istad.chanchhaya.ecommerce.domain.valueobject.PaymentStatus;
 import co.istad.chanchhaya.ecommerce.payment.domain.valueobject.PaymentId;
-import com.sethdevkh.ecommerce.system.domain.entity.AggregateRoot;
-import com.sethdevkh.ecommerce.system.domain.valueobject.CustomerId;
-import com.sethdevkh.ecommerce.system.domain.valueobject.Money;
-import com.sethdevkh.ecommerce.system.domain.valueobject.OrderId;
-import com.sethdevkh.ecommerce.system.domain.valueobject.PaymentStatus;
 
 import java.time.ZoneId;
 import java.time.ZonedDateTime;

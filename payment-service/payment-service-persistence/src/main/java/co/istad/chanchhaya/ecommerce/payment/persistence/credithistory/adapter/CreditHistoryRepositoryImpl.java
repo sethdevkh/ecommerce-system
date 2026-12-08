@@ -1,12 +1,11 @@
 package co.istad.chanchhaya.ecommerce.payment.persistence.credithistory.adapter;
 
-
+import co.istad.chanchhaya.ecommerce.domain.valueobject.CustomerId;
 import co.istad.chanchhaya.ecommerce.payment.persistence.credithistory.entity.CreditHistoryEntity;
 import co.istad.chanchhaya.ecommerce.payment.persistence.credithistory.mapper.CreditHistoryPersistenceMapper;
 import co.istad.chanchhaya.ecommerce.payment.persistence.credithistory.repository.CreditHistoryJpaRepository;
 import co.istad.chanchhaya.ecommerce.payment.domain.entity.CreditHistory;
 import co.istad.chanchhaya.ecommerce.payment.domain.ports.output.repository.CreditHistoryRepository;
-import com.sethdevkh.ecommerce.system.domain.valueobject.CustomerId;
 import org.springframework.stereotype.Component;
 
 import java.util.List;

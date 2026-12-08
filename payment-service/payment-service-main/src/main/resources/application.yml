@@ -15,28 +15,16 @@ spring:
       config:
         file-extension: yaml
         namespace: ${spring.profiles.active}
-#      discovery:
-#        namespace: ${spring.profiles.active}
-#      username: nacos
-#      password: qwer
-#      server-addr: 127.0.0.1:8848
       discovery:
-        server-addr: localhost:8848
-        username: nacos
-        password: 6090
         namespace: ${spring.profiles.active}
-#  datasource:
-#    driver-class-name: org.postgresql.Driver
-#    username: ecommerce_usr
-#    password: qwerqwer
-#    url: jdbc:postgresql://localhost:8432/db_payment
-
+      username: nacos
+      password: qwer
+      server-addr: 127.0.0.1:8848
   datasource:
-    url: jdbc:postgresql://localhost:5432/db_payment
-    username: ecom_user
-    password: ecom_password
     driver-class-name: org.postgresql.Driver
-
+    username: ecommerce_usr
+    password: qwerqwer
+    url: jdbc:postgresql://localhost:8432/db_payment
   jpa:
     hibernate:
       ddl-auto: update
@@ -44,3 +32,7 @@ spring:
     properties:
       hibernate:
         format_sql: true
+rocketmq:
+  name-server: 127.0.0.1:9876
+  producer:
+    group: ${spring.application.name}-group

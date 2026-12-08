@@ -1,1 +1,0 @@
-package com.sethdevkh.ecommerce.system.starter;

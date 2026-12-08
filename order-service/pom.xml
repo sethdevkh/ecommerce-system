@@ -3,16 +3,15 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-
     <parent>
-        <groupId>com.sethdevkh</groupId>
+        <groupId>co.istad.chanchhaya</groupId>
         <artifactId>ecommerce-system</artifactId>
         <version>0.0.1-SNAPSHOT</version>
     </parent>
 
     <artifactId>order-service</artifactId>
-    <packaging>pom</packaging>
 
+    <packaging>pom</packaging>
     <modules>
         <module>order-service-domain</module>
         <module>order-service-persistence</module>

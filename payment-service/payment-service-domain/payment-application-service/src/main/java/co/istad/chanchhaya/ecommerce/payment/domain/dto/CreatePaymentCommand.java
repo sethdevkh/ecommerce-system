@@ -1,11 +1,15 @@
 package co.istad.chanchhaya.ecommerce.payment.domain.dto;
 
+import co.istad.chanchhaya.ecommerce.domain.valueobject.PaymentOrderStatus;
+
 import java.math.BigDecimal;
 import java.util.UUID;
 
 public record CreatePaymentCommand(
+        UUID paymentId,
         UUID orderId,
         UUID customerId,
-        BigDecimal price
+        BigDecimal price,
+        PaymentOrderStatus paymentOrderStatus
 ) {
 }

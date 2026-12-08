@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <parent>
         <artifactId>payment-service</artifactId>
-        <groupId>com.sethdevkh</groupId>
+        <groupId>co.istad.chanchhaya</groupId>
         <version>0.0.1-SNAPSHOT</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
@@ -12,8 +12,14 @@
     <artifactId>payment-service-messaging</artifactId>
 
     <dependencies>
+
         <dependency>
-            <groupId>com.sethdevkh</groupId>
+            <groupId>co.istad.chanchhaya</groupId>
+            <artifactId>common-rocketmq</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>co.istad.chanchhaya</groupId>
             <artifactId>payment-application-service</artifactId>
         </dependency>
         <dependency>

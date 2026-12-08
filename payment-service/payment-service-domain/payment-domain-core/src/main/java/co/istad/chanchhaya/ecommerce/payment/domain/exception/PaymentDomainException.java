@@ -1,7 +1,6 @@
 package co.istad.chanchhaya.ecommerce.payment.domain.exception;
 
-
-import com.sethdevkh.ecommerce.system.domain.exception.DomainException;
+import co.istad.chanchhaya.ecommerce.domain.exception.DomainException;
 
 public class PaymentDomainException extends DomainException {
 

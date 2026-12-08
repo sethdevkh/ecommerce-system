@@ -1,10 +1,10 @@
 package co.istad.chanchhaya.ecommerce.payment.domain.entity;
 
+import co.istad.chanchhaya.ecommerce.domain.entity.BaseEntity;
+import co.istad.chanchhaya.ecommerce.domain.valueobject.CustomerId;
+import co.istad.chanchhaya.ecommerce.domain.valueobject.Money;
 import co.istad.chanchhaya.ecommerce.payment.domain.valueobject.CreditHistoryId;
 import co.istad.chanchhaya.ecommerce.payment.domain.valueobject.TransactionType;
-import com.sethdevkh.ecommerce.system.domain.entity.BaseEntity;
-import com.sethdevkh.ecommerce.system.domain.valueobject.CustomerId;
-import com.sethdevkh.ecommerce.system.domain.valueobject.Money;
 
 public class CreditHistory extends BaseEntity<CreditHistoryId> {
 
